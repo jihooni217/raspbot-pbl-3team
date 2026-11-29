@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/eed7b209-75b9-433f-b449-a0a8d11d4d99
 - **Root-cause analysis**: Lined up run logs with the robot's camera video to narrow down causes, and changed one thing at a time (see the case studies below).
 - **Repo and presentation**: GitHub organization, demo plan, presentation materials.
 
-<sub>**Teammate contributions**: A few experiments (control panel No. 09, roundabout, slow sign) came in as teammate PRs; 1 of 4 was merged.<br>
+<sub>**Teammate contributions**: A few experiments (control panel No. 09, roundabout, slow sign) came in as teammate PRs and commits; 1 of 4 PRs was merged.<br>
 **AI tools**: Code was written by Codex from the specs; robot checks over SSH, log organization and commits were assisted by Claude.</sub>
 
 ## How we built it
