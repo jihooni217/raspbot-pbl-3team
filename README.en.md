@@ -23,7 +23,7 @@ It follows the lane, changes speed by floor color, stops for people and STOP sig
 
 | Real-track laps | Corner accuracy | Full-route accuracy | Sign recognition |
 |:---:|:---:|:---:|:---:|
-| **7 / 7 runs** FINISH<br><sub>Nov 6, 37–44 s</sub> | **28% → 81%**<br><sub>photo test · swapped to a better version</sub> | **60% → 87%**<br><sub>photo test</sub> | **18 → 26 / 30**<br><sub>YOLO 320 → 640</sub> |
+| **7 / 7 runs** FINISH<br><sub>Nov 6, 37–44 s · excl. 2 person-stop tests</sub> | **28% → 81%**<br><sub>photo test · swapped to a better version</sub> | **60% → 87%**<br><sub>photo test</sub> | **18 → 26 / 30**<br><sub>YOLO 320 → 640</sub> |
 
 - **When**: Nov 1–6, 2026 (6 days) · Daegu University "AI Autonomous Driving Algorithm PBL"
 - **My part**: Team leader and main developer (specs, code, real-track testing, logs, presentation). Every commit except 5 by teammates is mine.
@@ -164,7 +164,7 @@ flowchart LR
 | Speed zones (speed up/down, photo test) | 0/5 | 5/5 |
 | Text commands (no wheels) | — | examples 10/10 · refusals 3/3 · paraphrases 5/5 |
 | Text commands (Nov 6, real robot on a box) | — | examples 10/10 · refusals 3/3 · max AI decision 9.46 s |
-| Real track, outer loop (Nov 6) | — | all 7 runs FINISH, 37.3–43.8 s |
+| Real track, outer loop (Nov 6) | — | all 7 runs FINISH, 37.3–43.8 s (2 person-stop test runs counted separately) |
 | Our feature: floor-color speed (Nov 6 runs) | — | all 7 runs ≈ 5.5 s boost on blue, average 25 on red |
 | Stop while driving (Nov 6 runs) | — | person model in 5 runs, left-side STOP in 4 runs. Right-side STOP not recognized |
 | Roundabout test (Nov 5) | — | 1 of 7 runs completed a circle. Stabilizing is the next task |
