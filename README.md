@@ -26,7 +26,7 @@
 | **7 / 7판** FINISH<br><sub>11/6, 37~44초</sub> | **28% → 81%**<br><sub>사진 시험</sub> | **60% → 87%**<br><sub>사진 시험</sub> | **18 → 26 / 30장**<br><sub>YOLO 320 → 640</sub> |
 
 - **기간**: 2026.11.1 ~ 11.6 (6일) · 대구대 「AI 자율주행 알고리즘 PBL」
-- **맡은 일**: 조장. 지시서부터 코드 · 실제 주행 검증 · 기록 · 발표까지 사실상 혼자 만들었습니다.
+- **맡은 일**: 조장 · 개발 전담 (지시서 · 코드 · 실제 주행 검증 · 기록 · 발표). 조원 커밋 5개를 빼면 커밋은 모두 직접 했습니다.
 - **하드웨어**: Yahboom RASPBOT-V2 (메카넘 바퀴 4개 · 카메라 짐벌 · 초음파 · 라인센서 4칸 · RGB 불빛) + Raspberry Pi 5
 
 ## 주행 영상
@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/eed7b209-75b9-433f-b449-a0a8d11d4d99
 
 <sub>원본 화질 다운로드: [큰길 한 바퀴](https://github.com/jihooni217/raspbot-pbl-3team/releases/download/demo-20261106/raspbot_outer_lap_20261105.mp4) · [로터리 시험](https://github.com/jihooni217/raspbot-pbl-3team/releases/download/demo-20261106/raspbot_rotary_test.mp4)</sub>
 
-## 내 역할 (조장 · 사실상 혼자 개발)
+## 내 역할 (조장 · 개발 전담)
 
 - **지시서 작성**: 기능마다 지시서를 직접 썼습니다. 지시서에는 목표, 규칙표, 숫자로 된 성공 기준, 안전 규칙이 들어갑니다. AI(Codex)는 이 지시서대로만 코드를 쓰도록 규칙([`AGENTS.md`](AGENTS.md))을 정했습니다.
 - **발표 시연 코드(13번) 완성**: 차선 따라가기, 바닥 색 속도, 사람·STOP 정지, START 정지를 한 프로그램에 합쳤습니다. 실제 트랙에서 직접 돌려 보며 7판 모두 완주할 때까지 맞췄습니다.
