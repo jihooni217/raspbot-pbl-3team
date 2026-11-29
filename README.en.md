@@ -23,7 +23,7 @@ It follows the lane, changes speed by floor color, stops for people and STOP sig
 
 | Real-track laps | Corner accuracy | Full-route accuracy | Sign recognition |
 |:---:|:---:|:---:|:---:|
-| **7 / 7 runs** FINISH<br><sub>Nov 6, 37–44 s</sub> | **28% → 81%**<br><sub>photo test</sub> | **60% → 87%**<br><sub>photo test</sub> | **18 → 26 / 30**<br><sub>YOLO 320 → 640</sub> |
+| **7 / 7 runs** FINISH<br><sub>Nov 6, 37–44 s</sub> | **28% → 81%**<br><sub>photo test · swapped to a better version</sub> | **60% → 87%**<br><sub>photo test</sub> | **18 → 26 / 30**<br><sub>YOLO 320 → 640</sub> |
 
 - **When**: Nov 1–6, 2026 (6 days) · Daegu University "AI Autonomous Driving Algorithm PBL"
 - **My part**: Team leader and main developer (specs, code, real-track testing, logs, presentation). Every commit except 5 by teammates is mine.
@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/eed7b209-75b9-433f-b449-a0a8d11d4d99
 
 ## My role (team leader · main developer)
 
-- **Spec-driven workflow, designed and written**: I wrote the spec for each feature (goal · rule table · numeric success criteria · safety) and set the working rules ([`AGENTS.md`](AGENTS.md)) so the AI (Codex) writes code only from those specs.
+- **Spec-driven workflow, designed and written**: I wrote the spec for each feature except the control panel (09) (goal · rule table · numeric success criteria · safety) and set the working rules ([`AGENTS.md`](AGENTS.md)) so the AI (Codex) writes code only from those specs.
 - **Integrated the demo program (No. 13)**: Combined lane following, floor-color speed, person/STOP stops and the START stop into one program, and tuned it on the real track myself until all 7 runs finished.
 - **Verification and logging**: Checked every change with photo tests and fake-device tests before spinning any wheel, and saved every real run to `results/` as CSV/JSON to decide by numbers (60+ logged runs of the outer loop alone).
 - **Root-cause analysis**: Lined up run logs with the robot's camera video to narrow down causes, and changed one thing at a time (see the case studies below).
