@@ -26,7 +26,7 @@ It follows the lane, changes speed by floor color, stops for people and STOP sig
 | **7 / 7 runs** FINISH<br><sub>Nov 6, 37–44 s</sub> | **28% → 81%**<br><sub>photo test</sub> | **60% → 87%**<br><sub>photo test</sub> | **18 → 26 / 30**<br><sub>YOLO 320 → 640</sub> |
 
 - **When**: Nov 1–6, 2026 (6 days) · Daegu University "AI Autonomous Driving Algorithm PBL"
-- **Team roles**: leader · driver · track & signs · measurement · records & presentation. This repo is maintained by the **team leader**.
+- **My part**: Team leader. In practice I built it on my own, from the specs to the code, real-track testing, logs and the presentation.
 - **Hardware**: Yahboom RASPBOT-V2 (4 mecanum wheels · camera gimbal · ultrasonic · 4-channel line sensor · RGB lights) + Raspberry Pi 5
 
 ## Videos
@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/eed7b209-75b9-433f-b449-a0a8d11d4d99
 
 <sub>Original quality: [outer loop](https://github.com/jihooni217/raspbot-pbl-3team/releases/download/demo-20261106/raspbot_outer_lap_20261105.mp4) · [roundabout test](https://github.com/jihooni217/raspbot-pbl-3team/releases/download/demo-20261106/raspbot_rotary_test.mp4)</sub>
 
-## My role (team leader · led the project)
+## My role (team leader · built it largely on my own)
 
 - **Spec-driven workflow, designed and written**: I wrote the spec for each feature (goal · rule table · numeric success criteria · safety) and set the working rules ([`AGENTS.md`](AGENTS.md)) so the AI (Codex) writes code only from those specs.
 - **Integrated the demo program (No. 13)**: Combined lane following, floor-color speed, person/STOP stops and the START stop into one program, and tuned it on the real track myself until all 7 runs finished.
@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/eed7b209-75b9-433f-b449-a0a8d11d4d99
 - **Root-cause analysis**: Lined up run logs with the robot's camera video to narrow down causes, and changed one thing at a time (see the case studies below).
 - **Repo and presentation**: GitHub organization, demo plan, presentation materials.
 
-<sub>**Team**: Some experiments such as the roundabout and the slow sign were done by teammates in their own branches (`mission-10-rotary`, `mission-08-slow-scurve-logo`) and PRs.<br>
+<sub>**Teammate contributions**: A few experiments (control panel No. 09, roundabout, slow sign) came in as teammate PRs; 1 of 4 was merged.<br>
 **AI tools**: Code was written by Codex from the specs; robot checks over SSH, log organization and commits were assisted by Claude.</sub>
 
 ## How we built it
