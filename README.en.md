@@ -118,7 +118,7 @@ flowchart LR
 
 - **Problem**: The more we changed the lane code, the more the car hit the wall or stopped at corners. With many versions mixed up, we could not tell which one was better.
 - **Approach**: Built a **photo test tool** from 1,798 photos of a hand-pushed lap and scored each version on the same photos.
-- **Result**: The three versions scored 83% · 28% · 24%. We kept the best one and made it steer less when the car is only slightly off the lane: **corners 81%**, wobble on straights 43 → 30. Another setting (80 px) scored lower (79%), so we undid it.
+- **Result**: The three versions scored 83% · 28% · 24%. We kept the best one and made it steer less when the car is only slightly off the lane: corners went 83% → **81%** (slightly lower), but wobble on straights dropped 43 → 30. Another setting (80 px) scored lower (79%), so we undid it.
 </details>
 
 <details>
